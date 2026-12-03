@@ -1,10 +1,10 @@
 ---
-title: 치GO빠지GO 개인정보처리방침 / Shoot & Scoot Privacy Policy
+title: 크로스 벤드: 시티 아웃스 개인정보처리방침 / Cross Bend: City Outs Privacy Policy
 ---
 
-# 치GO빠지GO 개인정보처리방침
+# 크로스 벤드: 시티 아웃스 개인정보처리방침
 
-치GO빠지GO(이하 "앱")는 회원가입이 없고(Google 로그인은 고를 수 있고 휴대폰 안에서만 쓰임), 개발자가 운영하는 서버로 개인정보를 보내지 않습니다. 이 버전은 봇(컴퓨터)과 하는 경기만 있습니다.
+크로스 벤드: 시티 아웃스(이하 "앱")는 회원가입이 없고(Google 로그인은 고를 수 있고 휴대폰 안에서만 쓰임), 개발자가 운영하는 서버로 개인정보를 보내지 않습니다. 이 버전은 봇(컴퓨터)과 하는 경기만 있습니다.
 
 ## 1. 앱이 기기 안에 저장하는 정보
 - 조작·화면·소리 설정(조작 방식, 감도, 자동 사격, 조준 도움, 기울기 조준, 진동, 소리 크기, 화면 품질, 지도 표시, 날씨 사용 여부), 봇전에서 고른 맵·인원·난이도, 고른 총, 과녁 연습 최고 기록, 첫 실행 안내를 봤는지, 받아 둔 날씨 예보.
@@ -36,9 +36,9 @@ title: 치GO빠지GO 개인정보처리방침 / Shoot & Scoot Privacy Policy
 
 ---
 
-# Shoot & Scoot Privacy Policy
+# Cross Bend: City Outs Privacy Policy
 
-Shoot & Scoot ("the app", Korean name 치GO빠지GO) has no accounts (optional Google sign-in is used on the phone only) and sends no personal information to any server run by the developer. This version has matches against bots (computer players) only.
+Cross Bend: City Outs ("the app", Korean name 크로스 벤드: 시티 아웃스) has no accounts (optional Google sign-in is used on the phone only) and sends no personal information to any server run by the developer. This version has matches against bots (computer players) only.
 
 1. **Stored on your device**: control, display and sound settings (control layout, sensitivity, auto fire, aim assist, tilt aiming, vibration, volume, graphics quality, map display, whether live weather is used), your last bot-match choices (map, team size, difficulty), your chosen guns, your best target-practice score, whether the first-launch note was shown, and the last weather forecast received. They are kept on your phone and are not sent to the developer. If your phone's Google backup is turned on, they may be included in that backup in your own Google account; the developer does not receive it and cannot see it. Uninstalling the app removes them from the phone; a copy in your Google backup (if on) may be restored when you reinstall and can be deleted in your phone's backup settings.
 2. **Sign in with Google (optional)**: if you choose "Sign in with Google" on the first screen, Google shows its sign-in window and the app reads only your name on the phone to show it on screen. Your e-mail address, account ID and photo are not stored and are not sent to the developer. The name is kept only on this phone and is removed by "Log out" in Settings or by uninstalling the app (if your phone's Google backup is on, it may be included in your own account's backup). Every feature works as a guest without signing in. The sign-in itself is handled under Google's Privacy Policy (https://policies.google.com/privacy).
