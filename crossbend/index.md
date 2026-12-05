@@ -4,7 +4,7 @@ title: 크로스 벤드: 시티 아웃스 개인정보처리방침 / Cross Bend:
 
 # 크로스 벤드: 시티 아웃스 개인정보처리방침
 
-크로스 벤드: 시티 아웃스(이하 "앱")는 회원가입이 없고(Google 로그인은 고를 수 있고 휴대폰 안에서만 쓰임), 개발자가 운영하는 서버로 개인정보를 보내지 않습니다. 이 버전은 봇(컴퓨터)과 하는 경기만 있습니다.
+크로스 벤드: 시티 아웃스(이하 "앱")는 회원가입이 없습니다(Google 로그인은 고를 수 있고 휴대폰 안에서만 쓰임). 봇(컴퓨터)과 하는 경기는 서버로 아무것도 보내지 않습니다. **온라인 대전**을 하면 게임을 위해 아래 4장의 정보가 Google Firebase 서버에 저장됩니다.
 
 ## 1. 앱이 기기 안에 저장하는 정보
 - 조작·화면·소리 설정(조작 방식, 감도, 왼쪽 사격 버튼, 조준 도움, 기울기 조준, 진동, 소리 크기, 화면 품질, 지도 표시, 날씨 사용 여부), 봇전에서 고른 맵·인원·난이도, 고른 총, 과녁 연습 최고 기록, 첫 실행 안내를 봤는지, 받아 둔 날씨 예보.
@@ -20,16 +20,31 @@ title: 크로스 벤드: 시티 아웃스 개인정보처리방침 / Cross Bend:
 - 인터넷 요청이므로 상대 서버에는 기기의 IP 주소가 보입니다. 이 정보는 MET Norway가 자기 방침(https://www.met.no/en/About-us/privacy)에 따라 처리하며 한국 밖에서 처리될 수 있습니다. 개발자는 이 정보를 받거나 보관하지 않습니다.
 - 설정의 "날씨"를 "맑음 고정"으로 바꾸면 요청하지 않습니다. 인터넷이 없어도 게임은 그대로 됩니다(맑은 날씨로).
 
-## 4. 광고와 결제
+## 4. 온라인 대전
+온라인 대전(빠른 매칭, 친구 방)을 하면 게임을 위해 다음 정보가 Google Firebase 서버(Google이 개발자 대신 처리하며 한국 밖에서 처리될 수 있음)에 저장됩니다.
+- **익명 번호**: 앱이 자동으로 받는 무작위 번호입니다. 이름, 전화번호, 이메일은 들어 있지 않습니다.
+- **닉네임**: 직접 정한 게임 이름입니다. 같은 방 사람에게 보입니다.
+- **온라인 등급**: 등급 점수, 판 수, 이긴 수. 같은 방 사람에게 보입니다.
+- **경기 정보**: 경기 중 자리, 조준, 사격, 맞은 것, 방 번호와 방 코드. 같은 방 사람에게 전해지고, 경기와 방이 끝나면 지워집니다.
+- **신고 기록**: 다른 사람을 신고하면 신고한 사람의 익명 번호, 신고 당한 닉네임, 이유가 남습니다. 악용을 막기 위해 최대 90일 둔 뒤 지웁니다.
+
+이 정보는 게임을 운영하는 데에만 쓰며 다른 회사에 팔거나 넘기지 않습니다. 모든 연결은 암호화(https)됩니다. 인터넷 연결이므로 Google 서버에는 기기의 IP 주소가 보이며, 이는 Google 방침에 따라 처리됩니다. Google 계정을 연결해도 그 이름이나 이메일은 서버로 보내지 않습니다.
+
+## 5. 온라인 기록과 계정 지우기
+- **앱 안에서 (바로 지워짐)**: 설정(톱니바퀴) → "계정" 탭 → "내 온라인 기록 지우기" → 확인. 서버의 닉네임, 등급, 익명 번호가 지워지고 이 폰의 온라인 로그인 값도 지워집니다.
+- **앱 없이 (앱을 지웠거나 폰을 바꿨을 때)**: kim.yw241024@gmail.com 으로 제목 "크로스 벤드 기록 삭제 요청", 내용에 쓰던 닉네임(과 대략 마지막으로 한 날)을 적어 보내 주세요. 받은 날부터 30일 안에 지우고 답장합니다.
+- 경기 정보는 원래 경기가 끝나면 지워지므로 남지 않습니다. 신고 기록은 위 4장처럼 최대 90일 뒤 지워집니다. 봇전만 했다면 서버에 남은 정보가 없습니다.
+
+## 6. 광고와 결제
 이 버전에는 광고가 없고, 앱 안에서 돈을 내는 것도 없습니다.
 
-## 5. 권한
-인터넷 연결(날씨 예보용), 네트워크 상태 확인, 진동(총을 쏘거나 맞을 때, 설정에서 끌 수 있음)을 씁니다. 위치, 연락처, 사진, 카메라, 마이크 권한은 쓰지 않습니다.
+## 7. 권한
+인터넷 연결(온라인 대전과 날씨 예보용), 네트워크 상태 확인, 진동(총을 쏘거나 맞을 때, 설정에서 끌 수 있음)을 씁니다. 위치, 연락처, 사진, 카메라, 마이크 권한은 쓰지 않습니다.
 
-## 6. 어린이
+## 8. 어린이
 앱은 만 13세 이상을 대상으로 하며, 만 13세 미만 어린이를 대상으로 하지 않습니다.
 
-## 7. 문의
+## 9. 문의
 개발자 연락처: kim.yw241024@gmail.com
 
 시행일: 2026년 12월 5일
@@ -38,14 +53,16 @@ title: 크로스 벤드: 시티 아웃스 개인정보처리방침 / Cross Bend:
 
 # Cross Bend: City Outs Privacy Policy
 
-Cross Bend: City Outs ("the app", Korean name 크로스 벤드: 시티 아웃스) has no accounts (optional Google sign-in is used on the phone only) and sends no personal information to any server run by the developer. This version has matches against bots (computer players) only.
+Cross Bend: City Outs ("the app", Korean name 크로스 벤드: 시티 아웃스) has no sign-up (optional Google sign-in is used on the phone only). Matches against bots (computer players) send nothing to any server. If you play **online matches**, the information in section 4 is stored on Google Firebase servers to run the game.
 
 1. **Stored on your device**: control, display and sound settings (control layout, sensitivity, left fire button, aim assist, tilt aiming, vibration, volume, graphics quality, map display, whether live weather is used), your last bot-match choices (map, team size, difficulty), your chosen guns, your best target-practice score, whether the first-launch note was shown, and the last weather forecast received. They are kept on your phone and are not sent to the developer. If your phone's Google backup is turned on, they may be included in that backup in your own Google account; the developer does not receive it and cannot see it. Uninstalling the app removes them from the phone; a copy in your Google backup (if on) may be restored when you reinstall and can be deleted in your phone's backup settings.
 2. **Sign in with Google (optional)**: if you choose "Sign in with Google" on the first screen, Google shows its sign-in window and, after sign-in, gives the app your name, e-mail address and profile photo URL. The app shows only your name on the phone and discards the rest right away. Your e-mail address and photo are not stored and are not sent to the developer. The name is kept only on this phone and is removed by "Log out" in Settings or by uninstalling the app (if your phone's Google backup is on, it may be included in your own account's backup). Logging out does not remove the record in your Google Account that you signed in to this app; you can remove it under "Third-party apps & services" in your Google Account settings. Every feature works as a guest without signing in. The sign-in itself is handled under Google's Privacy Policy (https://policies.google.com/privacy).
 3. **Weather forecast**: to match the outdoor maps to the day's weather in Seoul, the app requests a forecast from the Norwegian Meteorological Institute (MET Norway, `api.met.no`). The request asks for **one fixed point in Seoul** (latitude 37.57, longitude 126.98). Its headers carry the app's name with the developer's contact e-mail (the same for every user, not your e-mail) and the last-modified time of the forecast the app received before (a value the server gave, so the same forecast is not downloaded again). Your location, device IDs and account details are not sent, and the app does not use the location permission. As with any internet request, the receiving server sees your device's IP address; MET Norway handles it under its own policy (https://www.met.no/en/About-us/privacy) and may process it outside your country. The developer does not receive or keep it. Choosing "맑음 고정" (always clear) under "날씨" (weather) in Settings stops the request. The game works offline (with clear weather).
-4. **Ads and purchases**: this version has no ads and nothing to buy.
-5. **Permissions**: internet access (for the forecast), network state, and vibration (when you fire or are hit; can be turned off). Location, contacts, photos, camera and microphone permissions are not used.
-6. **Children**: the app is intended for users aged 13 and over and is not directed at children under 13.
-7. **Contact**: kim.yw241024@gmail.com
+4. **Online matches**: when you play online (quick match or friend rooms), the following is stored on Google Firebase servers (Google processes it for the developer, possibly outside your country): an **anonymous ID** the app receives automatically (no name, phone number or e-mail); the **nickname** you choose (visible to players in the same room); your **online rating** (rating, matches played and won; visible in the room); **match data** (position, aim, shots, hits, room number and room code), which is relayed to players in the same room and deleted when the match and room end; and **reports** (the reporter's anonymous ID, the reported nickname and the reason), kept for up to 90 days to prevent abuse. This information is used only to run the game and is never sold or handed to other companies. All connections are encrypted (https). As with any internet connection, Google's servers see your device's IP address, handled under Google's policies. Your Google name or e-mail is not sent even if you link a Google account.
+5. **Deleting your online data and account**: in the app, open Settings (gear) → "계정" (Account) tab → "내 온라인 기록 지우기" (Delete my online data) → confirm; your nickname, rating and anonymous ID are deleted from the server right away and the online sign-in on this phone is cleared. Without the app (e.g. uninstalled or new phone), e-mail kim.yw241024@gmail.com with the subject "Cross Bend data deletion request" and the nickname you used (and roughly when you last played); we delete it within 30 days of receipt and reply. Match data is already deleted after each match; reports are deleted after at most 90 days. If you only played against bots, nothing is stored on the server.
+6. **Ads and purchases**: this version has no ads and nothing to buy.
+7. **Permissions**: internet access (for online matches and the forecast), network state, and vibration (when you fire or are hit; can be turned off). Location, contacts, photos, camera and microphone permissions are not used.
+8. **Children**: the app is intended for users aged 13 and over and is not directed at children under 13.
+9. **Contact**: kim.yw241024@gmail.com
 
 Effective date: December 5, 2026
