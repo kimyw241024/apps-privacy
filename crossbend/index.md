@@ -51,7 +51,7 @@ title: 크로스 벤드: 시티 아웃스 개인정보처리방침 / Cross Bend:
 ## 9. 문의
 개발자 연락처: kim.yw241024@gmail.com
 
-시행일: 2026년 12월 25일
+시행일: 2026년 12월 29일
 
 ---
 
@@ -69,4 +69,4 @@ Cross Bend: City Outs ("the app", Korean name 크로스 벤드: 시티 아웃스
 8. **Children**: the app is intended for users aged 13 and over and is not directed at children under 13.
 9. **Contact**: kim.yw241024@gmail.com
 
-Effective date: December 25, 2026
+Effective date: December 29, 2026
